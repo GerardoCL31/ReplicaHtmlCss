@@ -1,0 +1,61 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta{
+    width: 1000px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px gray;
+    padding: 16px;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contenido{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.but{
+    display: flex;
+    gap: 10px;
+}
+
+.masInfo{
+    background-color: rgb(104, 104, 209);
+    color: white;
+    border-radius: 7px;
+    height: 50px;
+    width: 80px;
+}
+
+.contactar{
+    border-radius: 7px;
+    color: blue;
+    width: 80px;
+}
+
+.imagen img{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
