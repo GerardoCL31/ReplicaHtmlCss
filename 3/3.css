@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: orange;
+    
+}
+
+.titulo h2{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.divisiones{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    flex: 1;
+}
+
+.izquierda{
+    background-color: #55585c;
+    color: white;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+.central{
+    background-color: #f2f2f2;
+    color: black;
+    padding: 20px;
+    flex: 2;
+    text-align: center;
+}
+
+.derecha{
+    background-color: #55585c;
+    color: white;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
